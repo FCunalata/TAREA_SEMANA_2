@@ -2,9 +2,8 @@
   "ExpandedNodes": [
     "",
     "\\Tipo_Datos",
-    "\\Tipo_Datos\\Controllers",
-    "\\Tipo_Datos\\Models\\Entidades"
+    "\\Tipo_Datos\\Controllers"
   ],
-  "SelectedNode": "\\Tipo_Datos\\Controllers\\HomeController.cs",
+  "SelectedNode": "\\Tipo_Datos\\appsettings.json",
   "PreviewInSolutionExplorer": false
 }
